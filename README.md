@@ -48,7 +48,7 @@ Optional Razorpay dependency:
 pip install razorpay
 Run locally
 1. Clone the repository:
-   git clone https://github.com/YOUR-USERNAME/quickpay.git
+   git clone https://github.com/shubhart123457/quick-pay-app
    cd quickpay
 2. Create and activate a virtual environment (recommended):
    Windows
